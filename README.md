@@ -1,4 +1,4 @@
-# Hi, I’m Mohammed Elmadhoun 👋
+# Hi, I’m Mohammed Elmadhoun 
 
 I’m a software engineer focused on backend development. I build REST APIs with Node.js and Express and design databases for applications like QR-based public transport ticketing and learning platforms that support offline access.
 
